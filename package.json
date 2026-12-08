@@ -1,0 +1,9 @@
+{
+  "name": "no-double-charge",
+  "version": "1.0.0",
+  "description": "A checkout that never charges a card twice: idempotency keys, unknown-outcome handling, one open attempt per order, and a chaos test that proves it.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.5" },
+  "scripts": { "test": "node --test" }
+}
