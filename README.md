@@ -1,5 +1,9 @@
 # no-double-charge
 
+[![tests](https://github.com/truthislam/no-double-charge/actions/workflows/test.yml/badge.svg)](https://github.com/truthislam/no-double-charge/actions/workflows/test.yml)
+
+**Skills shown:** Payments API integration · idempotency · fault-injection testing · Node.js · SQLite
+
 A checkout that **never charges a card twice**: not on a double click, not on a timeout, not when the
 server crashes mid-payment, and not when the customer re-types their card after an error.
 
